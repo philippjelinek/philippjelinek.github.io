@@ -11,12 +11,17 @@ redirect_from:
 
 Education
 ======
-* M.Sc. in Automation and Robotic Systems, TU Wien, 2025 – present (79/120 ECTS)
+* M.Sc. in Automation and Robotic Systems, TU Wien, 2025 – present (85.5/120 ECTS)
   * Thesis in progress
 * B.Sc. in Electrical Engineering and Information Technology, TU Wien, 2021 – 2025, graduated with distinction
   * Bachelor's thesis (06.05.2025): "Development of a USB Emulator for a Defect Probing Instrument"
 * HTL 3 Rennweg, Department of Mechatronics, 2015 – 2020
   * Matura (2020), passed with distinction
+
+Projects
+======
+* q
+* q
 
 Work experience
 ======
@@ -56,6 +61,7 @@ Interests
 ======
 * Sailing (inland waters skipper license, Binnenschein)
 
+<!-- 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
@@ -67,6 +73,7 @@ Talks
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>
+-->
 
 Teaching
 ======
